@@ -1,5 +1,13 @@
 [
   {
+    "id": "support-projectoo-082",
+    "date": "2026-12-25",
+    "category": "Mise à jour",
+    "title": "Le support ProjectOO est disponible !",
+    "image": "news-media/support-projectoo.png",
+    "text": "Besoin d'aide ? Depuis l'onglet **Support**, crée un ticket **In-game** ou **Launcher** et explique ton problème.\n\nÉchange directement avec notre équipe dans le launcher et reçois une notification à chaque réponse. Une fois ton problème résolu, tu peux fermer ton ticket et conserver l'historique de la conversation.\n\n**Aucun compte Discord n'est nécessaire.**"
+  },
+  {
     "id": "comptes-projectoo-080",
     "date": "2026-12-25",
     "category": "Mise à jour",
