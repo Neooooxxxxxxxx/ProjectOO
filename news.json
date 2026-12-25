@@ -1,5 +1,13 @@
 [
   {
+    "id": "stats-projectoo-084",
+    "date": "2026-12-25",
+    "category": "Mise à jour",
+    "title": "ProjectOO Stats est disponible !",
+    "image": "news-media/projectoo-stats.png",
+    "text": "Retrouve toute ta progression Skyblock directement dans le launcher grâce à **ProjectOO Stats**, dans la nouvelle catégorie **Joueur**.\n\nConsulte tes **pièces**, tes **shards**, tes soldes en banque, ta progression d'île, tes statistiques et tes annonces à l'hôtel des ventes. Reçois une notification lorsqu'un objet est vendu et retrouve l'historique de tes ventes.\n\nLes objets sont affichés avec leurs véritables icônes Minecraft. La version **0.8.4** corrige aussi les clics dans plusieurs interfaces en jeu et synchronise les soldes du HUD."
+  },
+  {
     "id": "support-projectoo-082",
     "date": "2026-12-25",
     "category": "Mise à jour",
