@@ -1,5 +1,13 @@
 [
   {
+    "id": "mods-projectoo-087",
+    "date": "2026-12-26",
+    "category": "Mise à jour",
+    "title": "ProjectOO Mods : un Skyblock recentré !",
+    "image": "news-media/projectoo-mods-087.png",
+    "text": "La version **0.8.7** recentre ProjectOO sur ton île, tes métiers et l’économie. **14 mods secondaires** ont été retirés et 23 sont conservés pour une expérience Skyblock plus cohérente.\n\n**Fertilizer {{icon:minecraft:wheat}}** : un nouveau bâton de croissance sur une zone de 5 x 5, un sac de 999 engrais et une recharge de cinq minutes, même hors connexion.\n\n**Dans le launcher**, consulte toutes les annonces de l’HDV et retrouve tes métiers, leur progression et leur prochaine récompense.\n\n**Relance ton launcher** pour installer la mise à jour !"
+  },
+  {
     "id": "stats-projectoo-084",
     "date": "2026-12-25",
     "category": "Mise à jour",
