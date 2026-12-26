@@ -1,5 +1,13 @@
 [
   {
+    "id": "farmer-projectoo-090",
+    "date": "2026-12-26",
+    "title": "ProjectOO 0.9.0 : l'éveil du Farmer",
+    "category": "In-game, Launcher",
+    "image": "news-media/farmer-projectoo-090.png",
+    "text": "{{icon:news-media/hof-090.png}} **Une nouvelle aventure agricole t’attend !** Découvre la Hoe of Farmer, une houe évolutive à 10 niveaux qui étend progressivement sa zone de récolte jusqu’à 20 × 20 blocs.\n\n{{icon:news-media/farmer-star-090.png}} **Les reliques du Farmer** : huit cultures, des éclats, des fragments, des cristaux rares et une étoile mystérieuse à fabriquer.\n\n{{icon:news-media/farmer-book-090.png}} **L’atelier du Farmer** te permet de transformer un livre et une étoile en un Book of Farmer aléatoire. Renouveau est le premier enchantement disponible ; les autres pouvoirs sommeillent encore.\n\n**17 succès secrets** sont à découvrir dans Minecraft (touche L) et dans le launcher. Retrouve aussi la progression de ta meilleure HOF dans tes statistiques.\n\nMets à jour ton launcher pour découvrir la version **0.9.0** !"
+  },
+  {
     "id": "mods-projectoo-087",
     "date": "2026-12-26",
     "category": "Mise à jour",
