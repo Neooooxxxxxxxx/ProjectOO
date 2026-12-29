@@ -1,5 +1,13 @@
 [
   {
+    "id": "companion-projectoo-0130",
+    "date": "2026-12-29",
+    "category": "In-game, Launcher",
+    "title": "0.13.0 · Companion Update",
+    "image": "news-media/companion-projectoo-0130.gif",
+    "text": "**Un nouveau compagnon t'attend.** Dès ta première arrivée, un petit esprit prend forme devant toi. Donne-lui un nom unique et pars à l'aventure : il ne sera visible que par toi.\n\n**Un compagnon vivant.** 40 animations, des particules, des clignements naturels et 58 sons originaux rythment ses mouvements et ses réactions. Il te suit en volant, avec une vraie inertie à l'accélération et au freinage.\n\n**Personnalise-le.** Dans Échap → Compagnon, découvre les trois apparences : Améthyste, Émeraude et Électrique, toutes visibles en 3D.\n\n**Il a tant à te raconter.** Appuie sur G (touche configurable) pour discuter avec lui. Tiens ta Hoe of Farmer pour découvrir ses statistiques et ses secrets. Il t'enverra même quelques messages dans le canal Notifs.\n\nMets ton launcher à jour et rencontre ton compagnon !"
+  },
+  {
     "id": "chat-projectoo-0120",
     "date": "2026-12-29",
     "category": "In-game, Launcher",
