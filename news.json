@@ -1,5 +1,13 @@
 [
   {
+    "id": "chat-projectoo-0120",
+    "date": "2026-12-29",
+    "category": "In-game, Launcher",
+    "title": "ProjectOO 0.12.0 : un chat, trois canaux",
+    "image": "news-media/chat-projectoo-0120.png",
+    "text": "**Principal** : vos discussions entre joueurs, avec grades et pseudos personnalisés.\n\n**Notifs** : les alertes météo, ClearLag et celles du launcher dans un seul canal.\n\n**Privé** : des conversations séparées pour chaque destinataire.\n\nUn chat plus compact, en HD, avec navigation au clavier et à la souris. Mettez votre launcher à jour !"
+  },
+  {
     "id": "interface-projectoo-0100",
     "date": "2026-12-28",
     "category": "In-game, Launcher",
