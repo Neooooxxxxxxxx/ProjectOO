@@ -1,5 +1,21 @@
 [
   {
+    "id": "constellation-projectoo-0148",
+    "date": "2026-12-30",
+    "category": "In-game, Launcher",
+    "title": "0.14.8 : les Constellations",
+    "image": "news-media/constellation-projectoo-0148.png",
+    "text": "**Un nouvel horizon pour le Farmer.** Avec /constellation, découvre l'Observatoire et la première constellation de ProjectOO : sept talents, 22 niveaux et un arbre de progression à compléter.\n\n**Développe tes talents.** Sol fertile, pousse supérieure, vitesse supérieure, qualité supérieure, bénédiction de l'étoile, Fermier agréé et bénédiction des shards. Obtiens de nouveaux avantages agricoles, un bonus d'XP et des chances supplémentaires de récompenses rares.\n\n**Fragments Astraux.** Termine tes quatre quêtes hebdomadaires pour recevoir un Fragment Astral. Un fragment permet de débloquer ou d'améliorer un talent. Chaque case entièrement maîtrisée devient dorée, jusqu'à illuminer la constellation.\n\nMets ton launcher à jour et découvre l'Observatoire !"
+  },
+  {
+    "id": "market-projectoo-0148",
+    "date": "2026-12-30",
+    "category": "In-game, Launcher",
+    "title": "0.14.8 : le Market",
+    "image": "news-media/market-projectoo-0148.png",
+    "text": "**Une économie qui évolue avec les joueurs.** Ouvre le Market avec /market pour acheter des cultures et des blocs, ou revendre tes récoltes directement depuis ton inventaire.\n\n**Les prix suivent la demande.** Le volume des achats et des ventes influence les cultures : une forte demande fait monter le prix et une demande faible le fait baisser. Les prix sont recalculés toutes les 15 minutes de fonctionnement du serveur.\n\n**Suis le marché.** Consulte le prix actuel, la variation depuis le dernier relevé et la courbe des sept derniers relevés. Les hausses apparaissent en vert, les baisses en rouge. Les récoltes se revendent au Market, les graines restent disponibles à l'Hôtel des ventes.\n\nÀ toi de profiter du bon moment pour acheter ou vendre !"
+  },
+  {
     "id": "companion-projectoo-0130",
     "date": "2026-12-29",
     "category": "In-game, Launcher",
