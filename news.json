@@ -1,5 +1,21 @@
 [
   {
+    "id": "farmer-tenue-0150",
+    "date": "2027-01-02",
+    "category": "In-game, Launcher",
+    "title": "0.15.0 : La tenue du Farmer",
+    "image": "news-media/farmer-tenue-0150.gif",
+    "text": "**La tenue du Farmer prend vie.** Chapeau de paille, chemise à manches retroussées, salopette et bottes : quatre pièces équipables, adaptées aux morphologies classiques et Slim, avec un reflet doré animé qui traverse l'ensemble de la tenue.\n\n**Chaque pièce compte.** Une, deux, trois ou quatre pièces donnent respectivement 25 %, 50 %, 75 % et 100 % de chance de doubler le produit d'une récolte mature. Avec trois pièces, bénéficie de +5 % sur le total des ventes de cultures au Market ; avec quatre, +10 %. Ces bonus n'affectent ni le cours public ni les graines.\n\nLes pièces sont intégrées pour les essais ; leur méthode d'obtention en survie reste à venir. Les nouveaux reflets ondulants des enchantements moddés s'étendent aussi aux livres et à la HOF."
+  },
+  {
+    "id": "cloudy-0150",
+    "date": "2027-01-02",
+    "category": "In-game, Launcher",
+    "title": "0.15.0 : Cloudy et les cultures de nuage",
+    "image": "news-media/cloudy-0150.png",
+    "text": "**Une météo nouvelle : Cloudy.** Le ciel devient nuageux sans autre malus ni bonus de météo. Lors de la récolte d'une culture mature en Skyblock pendant Cloudy, chaque graine réellement obtenue a une chance sur 20 (5 %) de devenir une Graine de nuage à la place.\n\n**Cultive tes nuages.** Plante tes graines sur de la terre labourée, laisse croître la plante en huit stades, puis récolte de la Pluche de nuage. La Pluche est vendable au /market, à partir de 108 coins l'unité au lancement ; son cours évolue comme les autres cultures. Aucune Graine de nuage n'est achetable au Market.\n\nLe Compagnon connaît ces nouveautés. Les écrans de chargement s'adaptent également à son style et affichent des conseils. La sécurité des îles a été améliorée : retour rapide en cas de chute dans le vide et eau contenue au-dessus des plateformes."
+  },
+  {
     "id": "constellation-projectoo-0148",
     "date": "2026-12-30",
     "category": "In-game, Launcher",
