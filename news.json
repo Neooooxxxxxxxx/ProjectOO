@@ -9,11 +9,11 @@
   },
   {
     "id": "market-projectoo-0148",
-    "date": "2026-12-30",
+    "date": "2027-01-01",
     "category": "In-game, Launcher",
-    "title": "0.14.8 : le Market",
-    "image": "news-media/market-projectoo-0148.png",
-    "text": "**Une économie qui évolue avec les joueurs.** Ouvre le Market avec /market pour acheter des cultures et des blocs, ou revendre tes récoltes directement depuis ton inventaire.\n\n**Les prix suivent la demande.** Le volume des achats et des ventes influence les cultures : une forte demande fait monter le prix et une demande faible le fait baisser. Les prix sont recalculés toutes les 15 minutes de fonctionnement du serveur.\n\n**Suis le marché.** Consulte le prix actuel, la variation depuis le dernier relevé et la courbe des sept derniers relevés. Les hausses apparaissent en vert, les baisses en rouge. Les récoltes se revendent au Market, les graines restent disponibles à l'Hôtel des ventes.\n\nÀ toi de profiter du bon moment pour acheter ou vendre !"
+    "title": "0.14.11 : le nouveau Market",
+    "image": "news-media/market-projectoo-01411.png",
+    "text": "**Vends tes récoltes.** Avec la 0.14.11, l’onglet Cultures de /market sert uniquement à vendre tes récoltes. Toutes les 15 minutes de fonctionnement du serveur, les cultures les moins vendues prennent de la valeur et les plus vendues baissent. Suis leur évolution pour choisir le bon moment pour vendre.\n\n**Achète tes graines et tes blocs.** Ils ont chacun leur onglet, à prix fixe et dans la limite de 64 unités par achat."
   },
   {
     "id": "companion-projectoo-0130",
